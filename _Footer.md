@@ -5,4 +5,6 @@
 The project has received funding from the European Union's Horizon Europe research and
 innovation programme under Grant Agreement No 101080288 ([PREPARE](https://prepare-rehab.eu/)).
 
-![EU flag](https://github.com/eriknovak/anonipy/tree/main/docs/assets/imgs/EU.png)
+<figure >
+  <img src="https://github.com/eriknovak/anonipy/blob/main/docs/assets/imgs/EU.png?raw=true" alt=European Union flag" width="80" />
+</figure>
