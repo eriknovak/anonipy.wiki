@@ -6,7 +6,13 @@ On a **local branch**, do the following:
 
 1. Update the CHANGELOG file, reflecting the changes done between the current and new versions.
 2. increment the version of the package in [anonipy/\_\_init\_\_.py](https://github.com/eriknovak/anonipy/blob/main/anonipy/__init__.py). **Make sure the increment is the same as the new release version.**
-3. Push the changes on GitHub's main branch.
+3. Push the changes on GitHub's main branch: 
+   ```bash
+   # add the changes    
+   git add CHANGELOG.md anonipy/__init__.py
+   # commit the changes
+   git commit -m "Increment version"
+   ```
 
 ### GitHub release
 
