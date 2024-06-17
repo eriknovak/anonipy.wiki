@@ -8,10 +8,9 @@ On a **local branch**, do the following:
 2. increment the version of the package in [anonipy/\_\_init\_\_.py](https://github.com/eriknovak/anonipy/blob/main/anonipy/__init__.py). **Make sure the increment is the same as the new release version.**
 3. Push the changes on GitHub's main branch: 
    ```bash
-   # add the changes    
    git add CHANGELOG.md anonipy/__init__.py
-   # commit the changes
    git commit -m "Increment version"
+   git push
    ```
 
 ### GitHub release
@@ -21,9 +20,9 @@ On GitHub, make a new release by:
 1. Go to **Releases**, found in the right metadata section
 2. Click **Draft a new release**
 3. Input a new tag in **Choose a tag** reflecting the changes:
-   - Patch: if it contains bug fixes (ex: 1.2.3 → 1.2.4)
-   - Minor: if it contains new non-breaking features (ex: 1.2.3 → 1.3.0)
-   - Major: if it contains new breaking features (ex: 1.2.3 → 2.0.0)
+   - **Patch**: if it contains bug fixes (ex: 1.2.3 → 1.2.4)
+   - **Minor**: if it contains new non-breaking features (ex: 1.2.3 → 1.3.0)
+   - **Major**: if it contains new breaking features (ex: 1.2.3 → 2.0.0)
 4. Click **Generate release notes**
 5. Check the release note
 6. Select **Publish release**
