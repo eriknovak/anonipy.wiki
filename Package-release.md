@@ -1,6 +1,6 @@
-## Automatic Release Pipeline
+# Automatic Release Pipeline
 
-### Changes made before GitHub release
+## Changes made before GitHub release
 
 On a **local branch**, do the following:
 
@@ -13,7 +13,7 @@ On a **local branch**, do the following:
    git push
    ```
 
-### GitHub release
+## GitHub release
 
 On GitHub, make a new release by:
 
@@ -29,15 +29,15 @@ On GitHub, make a new release by:
 
 This will trigger GitHub Actions to create a new binary and publish the new version to PyPI.
 
-## Manual Release Pipeline
+# Manual Release Pipeline
 
 Do this only if something goes wrong with the automatic pipeline.
 
-### Configuration
+## Configuration
 
 **Make sure you have configured PyPI correctly (use of tokens, etc.).**
 
-### Build package
+## Build package
 
 To build the package, run:
 
@@ -49,9 +49,9 @@ python -m pip install --upgrade build
 python -m build
 ```
 
-### Deploy package
+## Deploy package
 
-#### Test PyPI
+### Test PyPI
 
 To deploy the package, run:
 
@@ -80,7 +80,7 @@ pip install \
 ```
 This way, you can test the package without publishing it.
 
-#### Production PyPI
+### Production PyPI
 
 Once the testing is done successfully, run the following commands:
 
