@@ -27,7 +27,7 @@ On GitHub, make a new release by:
 5. Check the release note
 6. Select **Publish release**
 
-This will trigger GitHub Actions to create a new binary and publish the new version to PyPI.
+This will trigger GitHub Actions to create a new binary and publish the latest version to PyPI.
 
 # Manual Release Pipeline
 
@@ -76,7 +76,7 @@ python -m venv venv
 pip install \
     --index-url https://test.pypi.org/simple/ \
     --extra-index-url https://pypi.org/simple/ \
-    datachart
+    anonipy
 ```
 This way, you can test the package without publishing it.
 
